@@ -1,0 +1,70 @@
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+    font-family: sans-serif; 
+}
+
+body { 
+    background-color: #121212; 
+    color: #FFFFFF; 
+}
+
+.menu-superior {
+    background-color: #000000;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo { 
+    font-size: 24px; 
+    font-weight: bold; 
+}
+
+.menu-superior nav a {
+    color: #B3B3B3;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+.menu-superior nav a:hover { 
+    color: #FFFFFF; 
+}
+
+.contenido { 
+    padding: 40px; 
+}
+
+.contenido h1 { 
+    margin-bottom: 25px; 
+    font-size: 32px; 
+}
+
+.seccion-musicas {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 20px;
+}
+
+.musica-item {
+    min-width: 200px;
+    background-color: #181818;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    scroll-snap-align: start;
+}
+
+.musica-item audio { 
+    width: 100%; 
+    margin-top: 15px; 
+}
+
+.seccion-musicas::-webkit-scrollbar { 
+    display: none; 
+}
