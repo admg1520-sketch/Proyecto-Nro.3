@@ -1,0 +1,11 @@
+Para empezar el reproductor decidí no pedirle todo de golpe a la IA porque a veces se confunde. Lo dividí en dos partes, primero la estructura y luego los estilos.
+
+Le pedí solo el código HTML y con cada avance le decía que comprobar si todo estaba bien,armamos el contenedor principal, el espacio para la foto, el título y los botones de reproducción para cada canción.
+
+Mi idea fue ir paso a paso para que la ianp se volviera loca. Quería asegurarme de tener una estructura limpia en el HTML y luego usar el CSS para optimizar las líneas y que el código quedara ordenado.
+
+La ia me ayudó a avanzar rápido pero tuve que corregir varios detalles yo  porque no quedaron bien a la primera.
+
+La ia me puso la foto abajo del todo después del reproductor. Se veía muy raro el texto arriba y la imagen atras, así que entré lo tuv cambie yo para que  tuviera lógica.
+
+Como programéy lo hize todo desde el teléfono se me complicó algunas cosas como  armar las carpetas. Por eso no pude meter más canciones ni fotos diferentes, porque en el celular es un diferente a como lo es en una computadora, y decidí dejar tres ,tambien he de decir que aunque fuera diferente creo que fue un reto para ver lo mismo desde una forma diferente pero prefiero la computadora sin duda .
