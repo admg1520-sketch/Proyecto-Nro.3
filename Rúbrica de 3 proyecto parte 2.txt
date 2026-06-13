@@ -1,0 +1,5 @@
+Cree la estructura HTML5 para un reproductor de música ,que incluye un contenedor principal, una sección para la portada del álbum, el título de la canción, el nombre del artista, una barra de progreso, los botones de control (anterior, reproducir/pausar, siguiente) y una sección para la lista de canciones.
+
+El archivo CSS  para este reproductor, tiene una estética moderna y  oscura, con un fondo negro profundo y un contenedor principal gris muy oscuro con bordes redondeados y una sombra  para darle profundidad. Para los textos, usa una combinación de blanco y gris pálido que ga le de contraste .
+
+Ajustar los botones de control para que se alineen en una sola fila horizontal usando Flexbox con un espacio distribuido uniformemente. Asegúrando que los elementos sean responsivos usando porcentajes y que la interfaz este sin problemas .

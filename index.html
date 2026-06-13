@@ -3,43 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NOVA | Music Player</title>
+    <title>ECLIPSE - Music Player</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="app-layout">
+        <aside class="sidebar">
+            <div class="logo-container">
+                <div class="logo-eclipse"><span class="play-icon">&#9658;</span></div>
+                <div class="logo-text"><h1>ECLIPSE</h1><p>MUSIC PLAYER</p></div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li><a href="#" class="neon-btn">Principal</a></li>
+                    <li><a href="#" class="neon-btn">Explorar</a></li>
+                    <li><a href="#" class="neon-btn">Tu Biblioteca</a></li>
+                </ul>
+                <ul class="nav-list auth-list">
+                    <li><a href="#" class="neon-btn login">Iniciar Sesión</a></li>
+                    <li><a href="#" class="neon-btn register">Registrarte</a></li>
+                </ul>
+            </nav>
+        </aside>
 
-    <header class="menu-superior">
-        <div class="logo">NOVA</div>
-        <nav>
-            <a href="#">Inicio</a>
-            <a href="#">Biblioteca</a>
-        </nav>
-    </header>
+        <main class="player-visual">
+            <section class="genres-section">
+                <button class="genre-btn">Inglés</button>
+                <button class="genre-btn">Pop</button>
+                <button class="genre-btn">Bachata</button>
+            </section>
 
-    <main class="contenido">
-        <h1>Recomendados</h1>
-        <div class="seccion-musicas">
-            
-            <div class="musica-item">
-                <p>Que vas hacer hoy |Omar Courtz ft.De la Rose</p>
-                <audio controls src="que vas hacer hoy.mp3"></audio>
-                <img src="omar.jpg" alt="logo de omar">
+            <section class="carousel-section">
+               <h2>Músicas Más Sonadas</h2>
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <div class="carousel-item" data-index="0">
+                            <div class="album-cover"></div>
+                            <h3>BIRDS OF A FEATHER</h3>
+                            <p>Billie Eilish</p>
+                        </div>
+                        <div class="carousel-item" data-index="1">
+                            <div class="album-cover"></div>
+                            <h3>COSAS QUE NO TE DIJE</h3>
+                            <p>Saiko</p>
+                        </div>
+                        <div class="carousel-item" data-index="2">
+                            <div class="album-cover"></div>
+                            <h3>Que se mueran</h3>
+                            <p>Romeo Santos</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <audio id="audio-player"></audio>
+
+            <div class="central-play-glow">
+                <div class="central-play-btn" id="central-play">&#9658;</div>
             </div>
 
-            <div class="musica-item">
-                <p>NUBES|Omar Courtz ft.De la Rose</p>
-                <audio controls src="nubes.mp3"></audio>
-                <img src="nubes.jpg" alt="logo de omar">
+            <div class="progress-container" id="progress-container">
+                <span class="time" id="current-time">0:00</span>
+                <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+                <span class="time" id="total-time">0:00</span>
             </div>
 
-            <div class="musica-item">
-                <p>Who oh oh|Omar Courtz fr.ROA</p>
-                <audio controls src="who oh oh.mp3"></audio>
-                <img src="omar.jpg" alt="logo de omar">
+            <div class="player-controls">
+                <div class="ctrl-icon" id="prev-btn">&#9664;&#9664;</div>
+                <div class="ctrl-icon play-main" id="main-play">&#9658;</div>
+                <div class="ctrl-icon" id="next-btn">&#9654;&#9654;</div>
             </div>
-
-        </div>
-    </main>
-
+        </main>
+    </div>
+    <script src="script.js"></script>
 </body>
 </html>
